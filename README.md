@@ -60,3 +60,5 @@ Isso abrirá o aplicativo no seu navegador padrão. A partir daí, você pode ca
 <strong>Desenvolvido por: Beatriz Costa</strong><br>
 Inspirado por: Alejandro AO
 
+.
+..
